@@ -1,0 +1,67 @@
+The first thing you'll need in order to craft any of the items, tools or weapons is a bunch of the respective crystals for that item set. Here's where each crystal ore generates:
+
+<details>
+	<summary>Crystal Ore</summary>
+	<ul>
+		<li>Generates in all overworld biomes at y &lt; 64</li>
+		<li>Replaces stone, cobblestone and gravel</li>
+	</ul>
+</details>
+
+<details>
+	<summary>Fire Crystal Ore</summary>
+	<ul>
+		<li>Generates in hot, dry and hill biomes at y &lt; 64, and the nether at all elevations</li>
+		<li>Replaces stone, cobblestone, netherrack and lava</li>
+	</ul>
+</details>
+
+<details>
+	<summary>Cracked Ice</summary>
+	<ul>
+		<li>Generates in cold and snowy biomes at any height</li>
+		<li>Replaces ice and packed ice</li>
+	</ul>
+</details>
+
+<details>
+	<summary>Water Crystal Ore</summary>
+	<ul>
+		<li>Generates in all water biomes at y &lt; 64</li>
+		<li>Replaces stone, sand, gravel and cobblestone</li>
+	</ul>
+</details>
+
+<details>
+	<summary>Leaf Crystal Ore</summary>
+	<ul>
+		<li>Generates in biomes with lots of trees, like jungles and forests at y &lt; 64</li>
+		<li>Replaces stone</li>
+	</ul>
+</details>
+
+<details>
+	<summary>Earth Crystal Ore</summary>
+	<ul>
+		<li>Generates in mesas, mountains, and deserts at y &lt; 100</li>
+		<li>Replaces stone, cobblestone, dirt and all variations of normal terracotta</li>
+	</ul>
+</details>
+
+<details>
+	<summary>Air Crystal Ore</summary>
+	<ul>
+		<li>Generates everywhere at y &gt; 120</li>
+		<li>Replaces stone and cobblestone</li>
+	</ul>
+</details>
+
+<details>
+	<summary>End Crystal Ore</summary>
+	<ul>
+		<li>Generates anywhere in the End</li>
+		<li>Replaces endstone</li>
+	</ul>
+</details>
+
+All ores can be mined with an iron pickaxe or greater, and the tools, weapons and armor created from these crystals are better than diamond!
