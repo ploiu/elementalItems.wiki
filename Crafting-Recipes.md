@@ -44,7 +44,12 @@ In case you want to see the recipes, here's some examples below. Just remember t
 	<img src="https://raw.githubusercontent.com/ploiu/elementalItems/assets/craftingRecipeImages/crystal_ice.png" alt="Ice Shard">
 	<p>Water Crystal</p>
 	<img src="https://raw.githubusercontent.com/ploiu/elementalItems/assets/craftingRecipeImages/crystal_water.png" alt="Water Crystal">
-	<!--TODO leaf crystal-->
+	<p>Leaf Crystal</p>
+    <figure>
+        <img src="https://raw.githubusercontent.com/ploiu/elementalitems/assets/craftingRecipeImages/crystal_leaf.png" alt="Leaf Crystal">
+        <br>
+        <figcaption>Can be crafted with any vanilla leaf block</figcaption>
+    </figure>
 	<p>Earth Crystal</p>
 	<figure>
 		<img src="https://raw.githubusercontent.com/ploiu/elementalItems/assets/craftingRecipeImages/crystal_earth.png" alt="Earth Crystal">
