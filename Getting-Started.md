@@ -49,7 +49,7 @@ The first thing you'll need in order to craft any of the items, tools or weapons
 </details>
 
 <details>
-	<summary>Air Crystal Ore</summary>
+	<summary>Sky Crystal Ore</summary>
 	<ul>
 		<li>Generates everywhere at y &gt; 120</li>
 		<li>Replaces stone and cobblestone</li>
