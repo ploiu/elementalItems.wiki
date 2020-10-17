@@ -11,7 +11,7 @@ The first thing you'll need in order to craft any of the items, tools or weapons
 <details>
 	<summary>Fire Crystal Ore</summary>
 	<ul>
-		<li>Generates in hot, dry and hill biomes at y &lt; 40, and the nether at all elevations</li>
+		<li>Generates in hot, dry and hilly biomes at y &lt; 40, and the nether at all elevations</li>
 		<li>Replaces stone, cobblestone, netherrack and lava</li>
 	</ul>
 </details>
