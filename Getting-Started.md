@@ -20,7 +20,7 @@ The first thing you'll need in order to craft any of the items, tools or weapons
 	<summary>Cracked Ice</summary>
 	<ul>
 		<li>Generates in cold and snowy biomes at any height</li>
-		<li>Replaces ice and packed ice</li>
+		<li>Replaces ice, blue ice and packed ice</li>
 	</ul>
 </details>
 
