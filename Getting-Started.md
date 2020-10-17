@@ -11,7 +11,7 @@ The first thing you'll need in order to craft any of the items, tools or weapons
 <details>
 	<summary>Fire Crystal Ore</summary>
 	<ul>
-		<li>Generates in hot, dry and hill biomes at y &lt; 64, and the nether at all elevations</li>
+		<li>Generates in hot, dry and hill biomes at y &lt; 40, and the nether at all elevations</li>
 		<li>Replaces stone, cobblestone, netherrack and lava</li>
 	</ul>
 </details>
@@ -43,8 +43,8 @@ The first thing you'll need in order to craft any of the items, tools or weapons
 <details>
 	<summary>Earth Crystal Ore</summary>
 	<ul>
-		<li>Generates in mesas, mountains, and deserts at y &lt; 100</li>
-		<li>Replaces stone, cobblestone, dirt and all variations of normal terracotta</li>
+		<li>Generates in mesas and mountains at y &lt; 100</li>
+		<li>Replaces stone, cobblestone and all variations of normal terracotta</li>
 	</ul>
 </details>
 
@@ -64,4 +64,4 @@ The first thing you'll need in order to craft any of the items, tools or weapons
 	</ul>
 </details>
 
-All ores can be mined with an iron pickaxe or greater, and the tools, weapons and armor created from these crystals are better than diamond!
+All ores can be mined with a diamond pickaxe or greater, and the tools, weapons and armor created from these crystals are better than diamond! The only exception to this is cracked ice and the ice tools. Cracked ice can be mined with any tool, and is strong as iron. 
