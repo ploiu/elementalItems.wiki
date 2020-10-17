@@ -64,4 +64,4 @@ The first thing you'll need in order to craft any of the items, tools or weapons
 	</ul>
 </details>
 
-All ores can be mined with a diamond pickaxe or greater, and the tools, weapons and armor created from these crystals are better than diamond! The only exception to this is cracked ice and the ice tools. Cracked ice can be mined with any tool, and is strong as iron. 
+All ores can be mined with a diamond pickaxe or greater; and the tools, weapons and armor created from these crystals are better than diamond! The only exception to this is cracked ice and the ice tools. Cracked ice can be mined with any tool, and is strong as iron. 
