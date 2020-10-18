@@ -47,3 +47,60 @@ Each sword has its own special effect based off of the element representing it. 
 You may have noticed that there was an extra sword on the list: the Sword of Life and Death. It's not necessarily an elemental item, but it's been around since I first wrote this mod 6 years ago and I like it, so it's staying. It cannot be crafted, but can sometimes be found in stronghold chests.
 
 As I mentioned before, some swords can be combined together to create a "dual" sword. Below is a table with a list of these dual swords and what you need to craft it:
+
+<table>
+	<thead>
+		<tr>
+			<th>Sword</th>
+			<th>First Element</th>
+			<th>Second Element</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>Meteor Sword</td>
+			<td>Fire</td>
+			<td>Earth</td>
+		</tr>
+		<tr>
+			<td>FrostFire Sword</td>
+			<td>Fire</td>
+			<td>Ice</td>
+		</tr>
+		<tr>
+			<td>Steam Sword</td>
+			<td>Fire</td>
+			<td>Water</td>
+		</tr>
+		<tr>
+			<td>Typhoon Sword</td>
+			<td>Water</td>
+			<td>Sky</td>
+		</tr>
+		<tr>
+			<td>Blizzard Sword</td>
+			<td>Ice</td>
+			<td>Sky</td>
+		</tr>
+		<tr>
+			<td>Void Sword</td>
+			<td>Ice</td>
+			<td>Ender</td>
+		</tr>
+		<tr>
+			<td>Jungle Sword</td>
+			<td>Water</td>
+			<td>Leaf</td>
+		</tr>
+		<tr>
+			<td>Glacial Sword</td>
+			<td>Ice</td>
+			<td>Water</td>
+		</tr>
+		<tr>
+			<td>Pollen Sword</td>
+			<td>Leaf</td>
+			<td>Sky</td>
+		</tr>
+	</tbody>
+</table>
